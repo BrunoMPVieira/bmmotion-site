@@ -152,7 +152,7 @@
     if (modal && modal.classList.contains("is-open") && (e.target === modal || e.target.closest(".modal__close"))) closeModal();
   });
   document.addEventListener("keydown", function (e) {
-    if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("figure[data-trailer]")) { e.preventDefault(); e.target.click(); return; }
+    if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("figure[data-trailer], .phone")) { e.preventDefault(); e.target.click(); return; }
     if (e.key === "Escape") { closeModal(); setMenu(false); }
   });
 
@@ -164,6 +164,18 @@
       wrap.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="' + (btn.getAttribute("data-title") || "Vídeo") + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
     });
   });
+
+  /* Hero word rotator */
+  var rot = document.querySelector(".rotator");
+  if (rot) {
+    var items = rot.querySelectorAll(".rotator__item"), ri = 0;
+    setInterval(function () {
+      var cur = items[ri]; ri = (ri + 1) % items.length; var nxt = items[ri];
+      cur.classList.remove("is-active"); cur.classList.add("is-leaving");
+      nxt.classList.remove("is-leaving"); nxt.classList.add("is-active");
+      setTimeout(function () { cur.classList.remove("is-leaving"); }, 700);
+    }, 2800);
+  }
 
   /* Year */
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });

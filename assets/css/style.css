@@ -102,7 +102,7 @@ body::after {
   letter-spacing: -0.01em;
 }
 .h1 { font-size: clamp(3.4rem, 9vw, 8.2rem); }
-.hero .h1 { font-size: clamp(3.4rem, 8.4vw, 6.9rem); }
+.hero .h1 { font-size: clamp(3.2rem, 7.6vw, 6.2rem); }
 .h2 { font-size: clamp(2.6rem, 6.6vw, 5.6rem); }
 .h3 { font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 0.95; }
 .accent { color: var(--accent); }
@@ -368,6 +368,52 @@ body::after {
 .short-badge { position: absolute; z-index: 2; top: 14px; left: 14px; }
 .short-card h4 { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; font-size: 1.5rem; line-height: 1; margin-top: 6px; }
 .short-card p { color: var(--muted); font-size: .9rem; max-width: 300px; }
+
+/* ---------- Hero rotator + business link ---------- */
+.rotator { display: grid !important; justify-items: start; }
+.hero__grid > div { min-width: 0; }
+.rotator__item { grid-area: 1 / 1; white-space: normal; opacity: 0; transform: translateY(45%); filter: blur(6px); transition: opacity .6s var(--ease), transform .7s var(--ease), filter .6s; }
+.rotator__item.is-active { opacity: 1; transform: none; filter: none; }
+.rotator__item.is-leaving { opacity: 0; transform: translateY(-45%); filter: blur(6px); }
+.hero__biz { display: inline-flex; align-items: center; gap: 10px; margin-top: 22px; font-weight: 600; color: var(--text); border-bottom: 1px solid var(--line-2); padding-bottom: 4px; transition: color .3s, border-color .3s, gap .3s var(--ease); }
+.hero__biz:hover { color: var(--accent); border-color: var(--accent); gap: 14px; }
+.hero__biz svg { width: 16px; height: 16px; }
+
+/* ---------- Business row (portfolio) ---------- */
+.bizrow { display: grid; gap: 28px; align-items: center; margin-top: 20px; padding: clamp(24px, 3vw, 40px); border-radius: var(--radius); border: 1px solid var(--line); background: linear-gradient(135deg, rgba(120,90,255,.10), transparent 50%), var(--bg); }
+@media (min-width: 760px) { .bizrow { grid-template-columns: 1.4fr 1fr; } }
+.bizrow__text { display: grid; gap: 16px; justify-items: start; }
+.bizrow__text h3 { font-size: clamp(2rem, 3.6vw, 3rem); line-height: .95; }
+.bizrow__text p { color: var(--muted); max-width: 52ch; }
+.bizrow__text strong { color: var(--text); }
+
+/* ---------- Business page ---------- */
+.biz-hero__grid { display: grid; gap: clamp(40px, 6vw, 72px); align-items: center; }
+@media (min-width: 960px) { .biz-hero__grid { grid-template-columns: 1.3fr 1fr; } }
+.biz-hero .h1 { font-size: clamp(2.8rem, 7vw, 6.2rem); }
+.biz-hero__media { display: grid; place-items: center; }
+.phone { position: relative; width: min(320px, 78vw); aspect-ratio: 9 / 16; border-radius: 38px; overflow: hidden; background: #000; border: 10px solid #141417; box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 50px 120px -30px rgba(0,0,0,.95), 0 0 90px rgba(243,236,58,.12); cursor: pointer; transition: transform .6s var(--ease); }
+.phone:hover { transform: translateY(-6px) rotate(-1deg); }
+.phone video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.phone__notch { position: absolute; z-index: 2; top: 10px; left: 50%; transform: translateX(-50%); width: 34%; height: 22px; border-radius: 999px; background: #141417; }
+.phone__play { position: absolute; z-index: 2; left: 50%; bottom: 22px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 10px; padding: 6px 16px 6px 6px; border-radius: 999px; background: rgba(8,8,10,.6); border: 1px solid rgba(255,255,255,.22); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-weight: 600; font-size: .88rem; white-space: nowrap; }
+.phone__play .vf-play__icon { width: 36px; height: 36px; }
+.phone--lg { width: min(360px, 82vw); }
+.cards-4 { display: grid; gap: 20px; }
+@media (min-width: 700px) { .cards-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1100px) { .cards-4 { grid-template-columns: repeat(4, 1fr); } }
+.case { display: grid; gap: clamp(40px, 6vw, 80px); align-items: center; }
+@media (min-width: 900px) { .case { grid-template-columns: .9fr 1.1fr; } }
+.case__media { display: grid; place-items: center; }
+.case__body { display: grid; gap: 22px; }
+.case__facts { display: grid; gap: 12px; margin: 0; }
+@media (min-width: 560px) { .case__facts { grid-template-columns: 1fr 1fr; } }
+.case__facts div { padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: rgba(255,255,255,.02); }
+.case__facts dt { font-family: var(--font-mono); font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+.case__facts dd { margin: 0; font-weight: 600; line-height: 1.4; }
+
+/* ---------- Testimonial solo ---------- */
+.testimonial--solo { grid-template-columns: 1fr !important; max-width: 920px; }
 
 /* ---------- Pricing ---------- */
 .pricing { display: grid; gap: 20px; align-items: stretch; }
