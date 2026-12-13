@@ -43,3 +43,5 @@ pelo Bruno. **Não usar** `logo-zen-natal.png` (versão de Natal, com gorro) nem
 - MU AX: o vídeo do YouTube (`AGCszsNfr1c`) foi trocado pelo novo trailer local `assets/video/mu-ax.mp4`.
 - Louis Emulator saiu do grid de trabalhos e deu lugar ao MU TRON (`assets/video/mu-tron.mp4`).
   A página `trabalhos/louis-emulator-mu-online/` e os links do rodapé continuam no ar.
+- MU SACRED: miniatura agora é local (`assets/video/mu-sacred-poster.jpg`), sem depender do YouTube.
+- Números do topo: "+70 servidores de MU Online desde 2017" (informado pelo Bruno), no lugar de "6 servidores no portfólio".
