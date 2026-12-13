@@ -6,3 +6,40 @@ Publicado no Netlify: https://bmmotion.online
 - Sem etapa de build: o Netlify publica a raiz do repositório (`netlify.toml`).
 - Cores e tipografia: `assets/css/style.css` (bloco `:root`).
 - Interações: `assets/js/main.js`.
+
+## Parceria oficial — ZenMU (registrada em 13/12/2026)
+
+A BMMotion é a Video Maker oficial do ZenMU (MU Online, Season 2). A seção fica em `index.html`
+(`#parceiro-oficial`), logo depois da faixa amarela e antes de "Por trás de cada frame";
+os estilos estão no bloco "Parceiro oficial · ZenMU" no fim de `assets/css/style.css`.
+
+**Logo:** `parceiros/zenmu-logo.png` (327×334, fundo transparente) + `parceiros/zenmu-logo.webp`
+(sem perdas, mesmos pixels). É a logo normal do cabeçalho de https://zenmu.com.br
+(`/templates/celestial-aegis/img/logo-zen.png`), conferida pixel a pixel com o arquivo enviado
+pelo Bruno. **Não usar** `logo-zen-natal.png` (versão de Natal, com gorro) nem `logo.svg`
+(ícone genérico do template).
+
+**Links oficiais confirmados** (rodapé de https://zenmu.com.br em 13/12/2026):
+
+| Rede | Link | Como foi confirmado |
+|---|---|---|
+| Site | https://zenmu.com.br/ | site oficial |
+| Instagram | https://www.instagram.com/zenmuseason2 | rodapé do site; o perfil "ZenMu (@zenmuseason2)" aponta de volta para zenmu.com.br |
+| Discord | https://discord.gg/c9f3tJwjuN | rodapé do site; convite válido, servidor "ZenMu - Season 2" |
+| WhatsApp | https://zenmu.com.br/whatsappgroups | rodapé do site; a página avisa que o ZenMU **não tem grupo oficial**, só grupos da comunidade, por isso o rótulo é "Grupos da comunidade" |
+
+**Fora da seção:** Facebook (o link no site é só `https://facebook.com/`, sem página) e YouTube
+(o site não indica canal oficial; o vídeo embutido é de criador).
+
+**Vídeo:** `assets/video/short-zenmu.mp4` (vertical 720×1280, enviado pelo Bruno) + pôster.
+
+**Botões de contato da seção:**
+- "Quero ser parceiro oficial": mesmo WhatsApp do site (5511994223692) com a mensagem
+  "Olá, BMMotion! Vi que a BMMotion é a Video Maker oficial do ZenMU e quero uma parceria de
+  vídeos para o meu servidor. Não quero mais me preocupar com edição. Podemos conversar?"
+- Grupo de clientes BMMotion: https://chat.whatsapp.com/G8Bi1B5B8oh7ZcTnYlpCbK
+
+## Portfólio — alterações de 13/12/2026
+- MU AX: o vídeo do YouTube (`AGCszsNfr1c`) foi trocado pelo novo trailer local `assets/video/mu-ax.mp4`.
+- Louis Emulator saiu do grid de trabalhos e deu lugar ao MU TRON (`assets/video/mu-tron.mp4`).
+  A página `trabalhos/louis-emulator-mu-online/` e os links do rodapé continuam no ar.

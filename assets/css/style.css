@@ -637,3 +637,106 @@ body::after {
   .price-card h3 { font-size: 2rem; }
   .faq .answer { padding-right: 0; }
 }
+
+/* ---------- Parceiro oficial · ZenMU ---------- */
+.zen { isolation: isolate; overflow: hidden; }
+.zen::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(45% 40% at 18% 35%, rgba(77, 179, 214, 0.09), transparent 70%),
+    radial-gradient(40% 45% at 92% 85%, rgba(243, 236, 58, 0.08), transparent 70%); }
+.zen-card {
+  display: grid; gap: clamp(22px, 3vw, 36px);
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "head" "logo" "body" "social" "video";
+  padding: clamp(20px, 3.4vw, 44px);
+  border-radius: var(--radius);
+  border: 1px solid rgba(243, 236, 58, 0.3);
+  background: linear-gradient(135deg, rgba(243, 236, 58, 0.07), transparent 42%), var(--bg-2);
+  box-shadow: 0 40px 120px -60px rgba(243, 236, 58, 0.35);
+}
+.zen-head { grid-area: head; display: grid; justify-items: start; gap: 18px; }
+.zen-logo { grid-area: logo; }
+.zen-body { grid-area: body; display: grid; gap: 18px; align-content: start; }
+.zen-social { grid-area: social; }
+.zen-video { grid-area: video; align-content: start; }
+@media (min-width: 760px) {
+  .zen-card { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "head head" "logo video" "body body" "social social"; }
+}
+@media (min-width: 1100px) {
+  .zen-card { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 0.62fr); grid-template-areas: "logo head video" "logo body video" "social social social"; column-gap: 40px; }
+  .zen-head { align-self: end; }
+}
+
+/* Selo + título */
+.zen-seal { display: inline-flex; align-items: center; gap: 9px; padding: 9px 16px 9px 12px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-family: var(--font-mono); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; box-shadow: 0 10px 34px -10px rgba(243, 236, 58, 0.6); }
+.zen-seal svg { width: 18px; height: 18px; flex: none; }
+.zen-title { font-size: clamp(2.4rem, 8.4vw, 4rem); line-height: 0.9; }
+@media (min-width: 1100px) { .zen-title { font-size: clamp(2.6rem, 3.5vw, 3.5rem); } }
+.zen-text { color: var(--muted); font-size: clamp(1rem, 1.4vw, 1.08rem); max-width: 62ch; }
+.zen-formats { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Logo oficial (clicável) */
+.zen-logo { position: relative; display: grid; place-items: center; min-height: clamp(300px, 86vw, 380px); padding: 60px 12px 76px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line-2); background: radial-gradient(60% 55% at 50% 46%, rgba(77, 179, 214, 0.2), transparent 70%), radial-gradient(45% 40% at 50% 60%, rgba(204, 160, 58, 0.1), transparent 70%), #050507; transition: border-color .4s, box-shadow .5s var(--ease), transform .6s var(--ease); -webkit-tap-highlight-color: transparent; }
+@media (min-width: 760px) { .zen-logo { min-height: 100%; } }
+.zen-logo picture { display: contents; }
+.zen-logo img { position: relative; z-index: 1; width: min(90%, 300px); height: auto; filter: drop-shadow(0 18px 36px rgba(0, 0, 0, 0.65)); transition: transform .7s var(--ease), filter .6s var(--ease); animation: logoFloat 6s ease-in-out infinite; }
+.zen-logo .vf-corner { transition: transform .5s var(--ease), border-color .3s; }
+.zen-logo__hud { position: absolute; z-index: 2; top: 22px; left: 28px; right: 28px; display: flex; justify-content: space-between; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.78); }
+.zen-logo__cta { position: absolute; z-index: 2; left: 50%; bottom: 20px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border-radius: 999px; white-space: nowrap; font-size: 0.86rem; font-weight: 600; background: rgba(8, 8, 10, 0.62); border: 1px solid rgba(255, 255, 255, 0.2); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); transition: background .3s, color .3s, border-color .3s; }
+.zen-logo__cta svg { width: 15px; height: 15px; transition: transform .35s var(--ease); }
+.zen-logo:hover, .zen-logo:focus-visible { border-color: rgba(243, 236, 58, 0.6); box-shadow: 0 30px 90px -40px rgba(77, 179, 214, 0.55); }
+.zen-logo:hover img, .zen-logo:focus-visible img { transform: scale(1.07); filter: drop-shadow(0 0 26px rgba(77, 179, 214, 0.55)) drop-shadow(0 18px 36px rgba(0, 0, 0, 0.65)); }
+.zen-logo:hover .zen-logo__cta, .zen-logo:focus-visible .zen-logo__cta, .zen-logo:active .zen-logo__cta { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.zen-logo:hover .zen-logo__cta svg { transform: translate(2px, -2px); }
+.zen-logo:hover .vf-corner.tl { transform: translate(-5px, -5px); }
+.zen-logo:hover .vf-corner.tr { transform: translate(5px, -5px); }
+.zen-logo:hover .vf-corner.bl { transform: translate(-5px, 5px); }
+.zen-logo:hover .vf-corner.br { transform: translate(5px, 5px); }
+.zen-logo:active { transform: scale(0.985); }
+.zen-logo:active img { transform: scale(1.04); filter: drop-shadow(0 0 26px rgba(77, 179, 214, 0.55)); }
+
+/* Redes oficiais */
+.zen-social { display: grid; gap: 14px; padding-top: clamp(20px, 2.4vw, 28px); border-top: 1px solid var(--line); }
+.zen-social__label { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
+.zen-social__list { display: grid; gap: 10px; }
+@media (min-width: 560px) { .zen-social__list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .zen-social { grid-template-columns: auto 1fr; align-items: center; column-gap: 28px; } }
+.zen-social__link { position: relative; display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 12px 44px 12px 16px; border-radius: 14px; border: 1px solid var(--line-2); background: rgba(255, 255, 255, 0.03); transition: transform .45s var(--ease), border-color .3s, background .3s, box-shadow .45s var(--ease); -webkit-tap-highlight-color: transparent; }
+.zen-social__link::after { content: "↗"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); color: var(--dim); font-size: 1rem; transition: color .3s, transform .35s var(--ease); }
+.zen-social__link > svg { width: 26px; height: 26px; flex: none; color: var(--text); transition: color .3s, transform .45s var(--ease); }
+.zen-social__link > span:not(.sr-only) { display: grid; gap: 2px; font-weight: 600; line-height: 1.2; min-width: 0; }
+.zen-social__link small { font-family: var(--font-mono); font-size: 0.68rem; font-weight: 400; letter-spacing: 0.06em; color: var(--muted); overflow-wrap: anywhere; }
+.zen-social__link:hover, .zen-social__link:focus-visible { transform: translateY(-3px); border-color: rgba(243, 236, 58, 0.6); background: rgba(243, 236, 58, 0.06); box-shadow: 0 18px 40px -22px rgba(243, 236, 58, 0.55); }
+.zen-social__link:hover > svg, .zen-social__link:focus-visible > svg { color: var(--accent); transform: scale(1.12) rotate(-6deg); }
+.zen-social__link:hover::after, .zen-social__link:focus-visible::after { color: var(--accent); transform: translate(3px, calc(-50% - 3px)); }
+.zen-social__link:active { transform: scale(0.98); border-color: var(--accent); background: rgba(243, 236, 58, 0.1); }
+.zen-social__link:active > svg { color: var(--accent); }
+
+/* Vídeo do ZenMU */
+.zen-video .short-media { max-width: 320px; }
+@media (min-width: 1100px) { .zen-video { align-self: center; } }
+
+/* CTA de parceria */
+.zen-cta { position: relative; overflow: hidden; isolation: isolate; display: grid; gap: 24px; align-items: center; margin-top: 20px; padding: clamp(26px, 4.4vw, 52px); border-radius: var(--radius); background: var(--accent); color: var(--accent-ink); box-shadow: 0 30px 90px -40px rgba(243, 236, 58, 0.6); }
+.zen-cta::before { content: ""; position: absolute; inset: 0; z-index: -1; background: repeating-linear-gradient(-55deg, rgba(10, 10, 11, 0.045) 0 14px, transparent 14px 34px); }
+@media (min-width: 900px) { .zen-cta { grid-template-columns: 1fr auto; gap: 40px; } }
+.zen-cta__kicker { display: inline-flex; align-items: center; gap: 10px; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+.zen-cta__kicker::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent-ink); }
+.zen-cta h3 { font-size: clamp(2.1rem, 5vw, 3.6rem); line-height: 0.9; margin-top: 12px; }
+.zen-cta p { margin-top: 14px; font-size: clamp(1.02rem, 1.5vw, 1.18rem); font-weight: 500; line-height: 1.5; max-width: 54ch; }
+.btn.zen-cta__btn { --h: 66px; padding: 0 32px; background: var(--accent-ink); color: var(--accent); font-size: 1.08rem; font-weight: 700; box-shadow: 0 0 0 0 rgba(10, 10, 11, 0.4), 0 18px 40px -16px rgba(0, 0, 0, 0.65); animation: zenRing 2.4s infinite; }
+.btn.zen-cta__btn svg { width: 24px; height: 24px; color: #25d366; }
+.btn.zen-cta__btn:hover, .btn.zen-cta__btn:focus-visible { background: #000; color: var(--accent-2); transform: translateY(-3px) scale(1.02); }
+.btn.zen-cta__btn:hover svg { transform: rotate(-8deg) scale(1.08); }
+.btn.zen-cta__btn:active { transform: scale(0.98); }
+.btn.zen-cta__btn:focus-visible { outline-color: var(--accent-ink); }
+@keyframes zenRing { 0% { box-shadow: 0 0 0 0 rgba(10, 10, 11, 0.38), 0 18px 40px -16px rgba(0, 0, 0, 0.65); } 70% { box-shadow: 0 0 0 16px rgba(10, 10, 11, 0), 0 18px 40px -16px rgba(0, 0, 0, 0.65); } 100% { box-shadow: 0 0 0 0 rgba(10, 10, 11, 0), 0 18px 40px -16px rgba(0, 0, 0, 0.65); } }
+@media (max-width: 899px) { .btn.zen-cta__btn { width: 100%; white-space: normal; text-align: center; line-height: 1.2; padding: 12px 20px; } }
+.zen-cta__actions { display: grid; gap: 14px; justify-items: center; }
+.zen-cta__group { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 10px 20px; border-radius: 999px; border: 1.5px solid rgba(10, 10, 11, 0.8); color: var(--accent-ink); font-weight: 500; font-size: 0.95rem; line-height: 1.25; text-align: center; transition: background .3s, color .3s, transform .4s var(--ease); -webkit-tap-highlight-color: transparent; }
+.zen-cta__group svg { width: 20px; height: 20px; flex: none; transition: transform .4s var(--ease); }
+.zen-cta__group strong { font-weight: 700; }
+.zen-cta__group:hover, .zen-cta__group:focus-visible, .zen-cta__group:active { background: var(--accent-ink); color: var(--accent); transform: translateY(-2px); }
+.zen-cta__group:hover svg { transform: scale(1.12); }
+.zen-cta__group:focus-visible { outline-color: var(--accent-ink); }
+@media (max-width: 899px) { .zen-cta__actions { justify-items: stretch; } }
