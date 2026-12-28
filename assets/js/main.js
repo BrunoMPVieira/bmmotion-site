@@ -177,6 +177,20 @@
     }, 2800);
   }
 
+  /* Contagem regressiva: ao zerar, remove somente o contador */
+  document.querySelectorAll("[data-countdown]").forEach(function (el) {
+    var end = Date.parse(el.getAttribute("data-countdown"));
+    var set = function (u, n) { el.querySelector('[data-unit="' + u + '"]').textContent = (n < 10 ? "0" : "") + n; };
+    (function tick() {
+      var ms = end - Date.now();
+      if (!(ms > 0)) { el.remove(); return; }
+      var s = Math.floor(ms / 1000);
+      set("d", Math.floor(s / 86400)); set("h", Math.floor(s / 3600) % 24); set("m", Math.floor(s / 60) % 60); set("s", s % 60);
+      el.hidden = false;
+      setTimeout(tick, ms % 1000 + 1);
+    })();
+  });
+
   /* Year */
   document.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();

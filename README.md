@@ -50,6 +50,10 @@ Links informados pelo Bruno.
 | MU LOTUS | 2 | http://mulotus.net/ | [Discord](https://discord.com/invite/pDmB2dfk4u), [Instagram](https://www.instagram.com/mulotusonline), [YouTube](https://www.youtube.com/@MuLotus), [WhatsApp](https://chat.whatsapp.com/CdIK99bCgtXA2RWqMLSnc2), [Facebook](https://www.facebook.com/profile.php?id=61591806652197) |
 | MU PVP | 6 | https://mupvp.net/ | só [WhatsApp](https://chat.whatsapp.com/GE6kXXr2B1yCw8K3UTOCr6) |
 
+**Contador do MU PVP:** conta até 18/01/2027 20:00 de Brasília, a mesma data do contador de https://mupvp.net
+(conferida em 28/12/2026). Se o servidor mudar a data, atualizar `data-countdown` e o texto em `index.html`.
+Ao zerar, só o contador some.
+
 **Vídeos:** o MU LOTUS usa `assets/video/short-mu-lotus-halloween.mp4`. O MU PVP ainda não tem vídeo e mostra
 o quadro "Em breve" (`.soon`); quando o vídeo chegar, trocar esse bloco pelo botão `.short-media` dos outros cards.
 

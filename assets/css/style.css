@@ -762,7 +762,7 @@ body::after {
 .soon__logo { position: absolute; z-index: 0; left: 50%; top: 31%; width: 78%; translate: -50% -50%; filter: drop-shadow(0 0 26px rgba(var(--glow), 0.55)) drop-shadow(0 16px 26px rgba(0, 0, 0, 0.7)); animation: soonPulse 4.5s ease-in-out infinite; }
 .soon__text { position: absolute; z-index: 2; left: 12px; right: 12px; top: 56%; display: grid; gap: 10px; justify-items: center; text-align: center; }
 .soon__text small { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255, 255, 255, 0.82); }
-.soon__text strong { font-size: clamp(3rem, 15vw, 4.4rem); line-height: 0.86; color: var(--accent); text-shadow: 0 0 34px rgba(243, 236, 58, 0.35), 0 6px 22px rgba(0, 0, 0, 0.7); }
+.soon__text strong { white-space: nowrap; font-size: clamp(3rem, 15vw, 4.4rem); line-height: 0.86; color: var(--accent); text-shadow: 0 0 34px rgba(243, 236, 58, 0.35), 0 6px 22px rgba(0, 0, 0, 0.7); }
 .soon__bar { position: absolute; z-index: 2; left: 22%; right: 22%; bottom: 15%; height: 3px; border-radius: 3px; overflow: hidden; background: rgba(255, 255, 255, 0.16); }
 .soon__bar::after { content: ""; position: absolute; inset: 0; width: 42%; border-radius: inherit; background: var(--accent); box-shadow: 0 0 14px rgba(243, 236, 58, 0.8); animation: soonBar 2.6s ease-in-out infinite alternate; }
 .soon__embers i { position: absolute; z-index: 1; bottom: -8px; left: var(--x); width: var(--s, 4px); height: var(--s, 4px); border-radius: 50%; background: #ffb054; box-shadow: 0 0 10px 2px rgba(255, 110, 30, 0.75); opacity: 0; animation: soonEmber var(--t, 6s) linear var(--w, 0s) infinite; }
@@ -774,8 +774,17 @@ body::after {
 .soon__embers i:nth-child(6) { --x: 81%; --s: 3px; --t: 5.4s; --w: 3.8s; }
 .soon__embers i:nth-child(7) { --x: 90%; --t: 6.8s; --w: 1.2s; }
 @media (min-width: 760px) { .soon__text strong { font-size: 4.4rem; } }
-@media (min-width: 1100px) { .soon__text strong { font-size: clamp(3rem, 4.3vw, 3.5rem); } .soon__text small { font-size: 0.6rem; letter-spacing: 0.16em; } }
+@media (min-width: 1100px) { .soon__text strong { font-size: clamp(2.6rem, 4vw, 3.5rem); } .soon__text small { font-size: 0.6rem; letter-spacing: 0.16em; } }
 @keyframes soonSweep { 0%, 35% { transform: translateX(-45%); } 100% { transform: translateX(45%); } }
 @keyframes soonPulse { 50% { translate: -50% calc(-50% - 6px); scale: 1.03; } }
 @keyframes soonBar { from { transform: translateX(-10%); } to { transform: translateX(150%); } }
 @keyframes soonEmber { 0% { transform: translate(0, 0); opacity: 0; } 12% { opacity: 0.95; } 70% { opacity: 0.6; } 100% { transform: translate(14px, -420px); opacity: 0; } }
+
+/* Contagem regressiva da inauguração (MU PVP) */
+.launch { display: grid; gap: 12px; justify-items: center; max-width: 460px; padding: 16px; border-radius: 14px; border: 1px solid rgba(var(--glow), 0.45); background: radial-gradient(80% 90% at 50% 0, rgba(var(--glow), 0.2), transparent 75%), #0b0506; }
+.launch[hidden] { display: none; }
+.launch__title { font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; line-height: 1; letter-spacing: 0.06em; text-transform: uppercase; }
+.launch__units { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; width: 100%; }
+.launch__units li { display: grid; gap: 6px; text-align: center; }
+.launch__units b { padding: 10px 0; border-radius: 10px; border: 1px solid rgba(var(--glow), 0.5); background: linear-gradient(180deg, #5c1213, #2a0708); color: var(--accent); font-family: var(--font-display); font-weight: 800; font-size: 2.1rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.launch__units span, .launch__date { font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); text-align: center; }
