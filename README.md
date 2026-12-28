@@ -39,6 +39,20 @@ pelo Bruno. **Não usar** `logo-zen-natal.png` (versão de Natal, com gorro) nem
   vídeos para o meu servidor. Não quero mais me preocupar com edição. Podemos conversar?"
 - Grupo de clientes BMMotion: https://chat.whatsapp.com/G8Bi1B5B8oh7ZcTnYlpCbK
 
+## Parcerias oficiais — MU LOTUS e MU PVP (registradas em 28/12/2026)
+
+Cards em `index.html` (`#parceiro-mulotus` e `#parceiro-mupvp`), logo abaixo do ZenMU e no mesmo layout.
+Logos enviadas pelo Bruno, reduzidas para 720 px: `parceiros/mulotus-logo.*` e `parceiros/mupvp-logo.*`.
+Links informados pelo Bruno.
+
+| Parceiro | Season | Site | Redes |
+|---|---|---|---|
+| MU LOTUS | 2 | http://mulotus.net/ | [Discord](https://discord.com/invite/pDmB2dfk4u), [Instagram](https://www.instagram.com/mulotusonline), [YouTube](https://www.youtube.com/@MuLotus), [WhatsApp](https://chat.whatsapp.com/CdIK99bCgtXA2RWqMLSnc2), [Facebook](https://www.facebook.com/profile.php?id=61591806652197) |
+| MU PVP | 6 | https://mupvp.net/ | só [WhatsApp](https://chat.whatsapp.com/GE6kXXr2B1yCw8K3UTOCr6) |
+
+**Vídeos:** o MU LOTUS usa `assets/video/short-mu-lotus-halloween.mp4`. O MU PVP ainda não tem vídeo e mostra
+o quadro "Em breve" (`.soon`); quando o vídeo chegar, trocar esse bloco pelo botão `.short-media` dos outros cards.
+
 ## Portfólio — alterações de 13/12/2026
 - MU AX: o vídeo do YouTube (`AGCszsNfr1c`) foi trocado pelo novo trailer local `assets/video/mu-ax.mp4`.
 - Louis Emulator saiu do grid de trabalhos e deu lugar ao MU TRON (`assets/video/mu-tron.mp4`).
